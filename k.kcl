@@ -1,6 +1,6 @@
 package {
     name = "dsp_fir"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1563 K 有限响应滤波 (图形与媒体 / 信号处理)"

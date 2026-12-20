@@ -11,5 +11,11 @@ fn main() {
     let e = dsp_fir::filter_block(imp[..], empty[..]);
     assert(!e.ok && e.rc == 1);
     assert(dsp_fir::fir_diagnostic(e.rc) == "empty_fir_taps");
+    assert(dsp_fir::fir_diagnostic(0) == "ok");
+    assert(dsp_fir::fir_diagnostic(1) == "empty_fir_taps");
+    assert(dsp_fir::fir_diagnostic(2) == "empty_input_block");
+    assert(dsp_fir::fir_diagnostic(99) == "unknown_error");
+    let cov_e2 = dsp_fir::filter_block(empty[..], taps[..]);
+    assert(!cov_e2.ok && cov_e2.rc == 2);
     print("E2E OK");
 }
