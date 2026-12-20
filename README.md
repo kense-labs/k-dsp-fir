@@ -1,6 +1,6 @@
 # k-dsp-fir
 
-K1563 · 有限响应滤波 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1563 · 有限响应滤波 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 有限冲激响应(FIR)数字滤波器，执行因果抽头卷积并验证单位脉冲响应与零输入静音输出。
 
@@ -11,7 +11,7 @@ K1563 · 有限响应滤波 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import dsp_fir;`：
 
 ```sh
-k add kense-labs/k-dsp-fir --version "^0.1.0"
+k add kense-labs/k-dsp-fir --version "^0.1.1"
 k lock
 k audit
 ```
