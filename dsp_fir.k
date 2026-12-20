@@ -1,7 +1,7 @@
 namespace dsp_fir;
 
 import std;
-import .internal.core;
+import .internal.dsp_fir_core;
 
 struct FirResult {
     ok:        bool = false,
@@ -29,7 +29,7 @@ fn filter_block(x: const i64[:], taps: const i64[:]) -> FirResult {
     var first: i64 = 0;
     var last:  i64 = 0;
     for n in 0..x.len {
-        let y = core::fir_at(x, taps, n);
+        let y = dsp_fir_core::fir_at(x, taps, n);
         if n == 0 { first = y; }
         last = y;
         sum += y;
