@@ -11,14 +11,14 @@ struct FirResult {
     out_sum:   i64  = 0,
 }
 
-fn fir_diagnostic(rc: i64) -> const u8[:] {
+inline fn fir_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "empty_fir_taps"; }
     if rc == 2 { return "empty_input_block"; }
     return "unknown_error";
 }
 
-fn filter_block(x: const i64[:], taps: const i64[:]) -> FirResult {
+inline fn filter_block(x: const i64[:], taps: const i64[:]) -> FirResult {
     if taps.len == 0 || taps.len > 64 {
         return FirResult { ok: false, rc: 1, .. };
     }
